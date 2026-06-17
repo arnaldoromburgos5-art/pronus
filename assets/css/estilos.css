@@ -674,10 +674,14 @@ a:hover {
     color: var(--color-secondary);
     margin-bottom: 1.25rem;
     flex: 1;
-    display: -webkit-box;
-    -webkit-line-clamp: 3;
-    -webkit-box-orient: vertical;
+
+    /* Estructura estándar y segura */
     overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    /* Añadido como buena práctica moderna */
 }
 
 /* Metadatos del Proyecto */
