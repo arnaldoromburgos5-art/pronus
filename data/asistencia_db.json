@@ -1,0 +1,108 @@
+{
+    "estudiantes": [
+        {
+            "id": 1,
+            "nombre": "Carlos Mendoza",
+            "grado": "5to"
+        },
+        {
+            "id": 2,
+            "nombre": "Ana Gómez",
+            "grado": "5to"
+        },
+        {
+            "id": 3,
+            "nombre": "Luis Peralta",
+            "grado": "5to"
+        },
+        {
+            "id": 4,
+            "nombre": "Sofía Rodriguez",
+            "grado": "6to"
+        },
+        {
+            "id": 5,
+            "nombre": "Diego Martínez",
+            "grado": "6to"
+        },
+        {
+            "id": 6,
+            "nombre": "Elena Rostova",
+            "grado": "6to"
+        },
+        {
+            "id": 7,
+            "nombre": "juan david",
+            "grado": "5to"
+        }
+    ],
+    "profesores": [
+        {
+            "id": 1,
+            "nombre": "Prof. Lic. Carlos Ferreira",
+            "materia": "Programación Web"
+        },
+        {
+            "id": 2,
+            "nombre": "Prof. Ing. Andrea Espínola",
+            "materia": "Bases de Datos"
+        },
+        {
+            "id": 3,
+            "nombre": "Prof. Lic. Mabel Rojas",
+            "materia": "Análisis y Diseño"
+        },
+        {
+            "id": 4,
+            "nombre": "Prof. Ing. Gustavo Galeano",
+            "materia": "Redes de Computadoras"
+        }
+    ],
+    "asistencias": [
+        {
+            "id": 4,
+            "tipo": "profesor",
+            "ref_id": 1,
+            "nombre": "Prof. Lic. Carlos Ferreira",
+            "materia": "Programación Web",
+            "fecha": "2026-06-17",
+            "estado": "Presente"
+        },
+        {
+            "id": 5,
+            "tipo": "alumno",
+            "ref_id": 1,
+            "nombre": "Carlos Mendoza",
+            "grado": "5to",
+            "fecha": "2026-06-17",
+            "estado": "Presente"
+        },
+        {
+            "id": 6,
+            "tipo": "alumno",
+            "ref_id": 2,
+            "nombre": "Ana Gómez",
+            "grado": "5to",
+            "fecha": "2026-06-17",
+            "estado": "Presente"
+        },
+        {
+            "id": 7,
+            "tipo": "alumno",
+            "ref_id": 3,
+            "nombre": "Luis Peralta",
+            "grado": "5to",
+            "fecha": "2026-06-17",
+            "estado": "Presente"
+        },
+        {
+            "id": 8,
+            "tipo": "alumno",
+            "ref_id": 7,
+            "nombre": "juan david",
+            "grado": "5to",
+            "fecha": "2026-06-17",
+            "estado": "Llegada Tardía"
+        }
+    ]
+}
